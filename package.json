@@ -1,0 +1,20 @@
+{
+  "name": "3d-fan-flat-earth",
+  "version": "1.0.0",
+  "description": "A 3D scene with a flat disc and grid skybox using Three.js",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.158.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "keywords": ["threejs", "3d", "webgl"],
+  "author": "",
+  "license": "MIT"
+}
